@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>VeePy — Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+  color: #1c1c1e; background: #ffffff; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6ea; background: #111114; } a { color: #6aa3ff; } }
+a { color: #0a64d6; text-decoration: none; } a:hover { text-decoration: underline; }
+header.site { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap;
+  border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: .75rem; margin-bottom: 2rem; }
+header.site .brand { font-weight: 700; font-size: 1.15rem; }
+header.site nav a { margin-right: 1rem; font-size: .95rem; }
+h1 { font-size: 1.9rem; margin-top: .5rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+code { background: rgba(128,128,128,.15); padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(128,128,128,.25);
+  font-size: .85rem; color: #8a8a8e; }
+</style>
+</head>
+<body>
+<header class="site">
+  <span class="brand"><a href="../">VeePy</a></span>
+  <nav>
+    <a href="../privacy/">Privacy</a>
+    <a href="../terms/">Terms</a>
+    <a href="../support/">Support</a>
+  </nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p><strong>Last updated: 14 June 2026</strong></p>
+<p>VeePy is a code editor and on-device Python IDE for iPhone and iPad. This policy
+explains exactly what data VeePy does and does not handle. The short version:
+<strong>VeePy has no servers, no accounts, and no tracking. Your code, your keys, and
+your activity stay on your device unless you explicitly send them somewhere.</strong></p>
+<h2>1. We do not collect personal data</h2>
+<p>VeePy contains <strong>no analytics, no crash reporters, no advertising SDKs, and no
+third-party telemetry</strong>. We do not run any backend that receives your data. We do
+not know which files you open, how often you run code, what you type, or whether
+you use the app at all. There are no user accounts and no sign-up.</p>
+<p>Apple's standard, OS-level crash reports may be sent to <strong>Apple</strong> if you opted in
+during iOS setup. Those go to Apple, never to us, and are governed by Apple's
+privacy policy — not this one.</p>
+<h2>2. Your files and code</h2>
+<p>All files you create or edit, and all Python code you run, stay <strong>on your device</strong>.
+Python executes locally inside the app; nothing is uploaded to run it. The only
+times data leaves your device are the user-initiated network actions listed in
+Section 3 — and each one is started by you, by tapping a button. There is no
+background sync and no background fetch.</p>
+<h2>3. Network features (all user-initiated)</h2>
+<p>VeePy never talks to the network on its own. Network activity happens only when
+you explicitly trigger one of these features:</p>
+<ul>
+<li><strong>AI assistant (optional, bring-your-own-key).</strong> If you configure an AI
+  provider, the prompt and the code context you choose to share are sent
+  <strong>directly to the AI provider you selected</strong> (for example OpenAI, Anthropic, or
+  OpenRouter). VeePy has no AI server in the middle — requests go straight from
+  your device to that provider over HTTPS. <strong>Before any data is sent to a given
+  provider for the first time, VeePy shows a consent screen that names the exact
+  provider and states that your data will leave the device. Nothing is sent until
+  you approve.</strong> Consent is tracked per provider and can be withdrawn. What the
+  provider does with the data is governed by that provider's own privacy policy.
+  The AI assistant is explanatory only; it cannot run code for you.</li>
+<li><strong>Git.</strong> Fetch, pull, and push contact only the remote repository you
+  configured, when you tap the corresponding button.</li>
+<li><strong>SSH / SFTP (optional).</strong> Connecting to a server, or pulling/pushing a remote
+  file, contacts only the host you entered, when you initiate it.</li>
+<li><strong>iCloud Drive folders (optional, Pro).</strong> If you link an iCloud folder, files
+  are pulled or pushed <strong>only</strong> when you tap Pull or Push. They sync only through
+  your own private iCloud account (Apple's infrastructure), never through us.
+  There is no automatic background sync.</li>
+<li><strong>In-app purchases.</strong> Purchase and restore go through Apple's StoreKit. We never
+  see your payment details; Apple handles the transaction.</li>
+</ul>
+<h2>4. Credentials and API keys</h2>
+<p>API keys, SSH/SFTP credentials, and SSH private keys you enter are stored <strong>only
+in the device Keychain</strong> (Apple's encrypted credential store). They are never
+transmitted to us — we have no server to transmit them to — and are sent only to
+the corresponding service (your AI provider, your git/SSH/SFTP host) when you use
+that feature.</p>
+<h2>5. Children</h2>
+<p>VeePy does not knowingly collect any data from anyone, including children. The App
+Store age rating is 13+.</p>
+<h2>6. Third-party services</h2>
+<p>When you choose to use them, the following independent services receive only the
+data you direct to them, under their own privacy policies:</p>
+<ul>
+<li>AI providers you configure (e.g. OpenAI, Anthropic, OpenRouter, or any custom
+  OpenAI-compatible endpoint you specify).</li>
+<li>Git/SSH/SFTP hosts you connect to.</li>
+<li>Apple (App Store purchases, iCloud Drive, optional crash reports).</li>
+</ul>
+<p>VeePy bundles open-source components (editor, syntax engine, Python runtime, SSH
+library). They run entirely on-device and do not transmit your data.</p>
+<h2>7. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this page with a new
+"last updated" date.</p>
+<h2>8. Contact</h2>
+<p>Questions about privacy? Email <strong>burbekristina222+veepy@gmail.com</strong>.</p>
+</main>
+<footer>
+  VeePy — code editor &amp; on-device Python IDE for iPhone and iPad.
+  Contact: <a href="mailto:burbekristina222+veepy@gmail.com">burbekristina222+veepy@gmail.com</a>
+</footer>
+</body>
+</html>
